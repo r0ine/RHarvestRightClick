@@ -1,0 +1,15 @@
+name: RHarvestRightClick
+version: '${project.version}'
+main: com.kemal.rharvest.RHarvestPlugin
+api-version: '1.21'
+author: Kemal
+description: Olgun ekinleri sağ tıkla toplar ve yeniden eker
+commands:
+  rharvest:
+    description: RHarvestRightClick yönetim komutu
+    usage: /rharvest reload
+permissions:
+  rharvest.use:
+    default: true
+  rharvest.admin:
+    default: op

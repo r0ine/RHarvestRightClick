@@ -1,0 +1,21 @@
+enabled-crops:
+  - WHEAT
+  - CARROTS
+  - POTATOES
+  - BEETROOTS
+  - NETHER_WART
+  - COCOA
+  - SWEET_BERRY_BUSH
+
+disabled-worlds: []
+sneak-bypasses-harvest: true
+charge-one-seed-for-replant: true
+fortune-bonus: true
+play-sound: true
+show-particles: true
+
+messages:
+  prefix: '<dark_gray>[<green>RHarvest</green>]</dark_gray> '
+  no-permission: '<red>Bu komut için yetkin yok.'
+  config-reloaded: '<green>Ayarlar yeniden yüklendi. %count% ürün etkin.'
+  usage: '<gray>Kullanım: <white>/rharvest reload'
